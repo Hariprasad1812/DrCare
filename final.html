@@ -1,0 +1,3406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dr.Care</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+    background:white;
+}
+
+/* ================= TOP HEADER ================= */
+
+.top-header{
+    width:100%;
+    background:#f8f8f8;
+    padding:28px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:800;
+    color:#000;
+}
+
+.logo span{
+    color:#2f80ff;
+}
+
+.top-info{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.icon-box{
+    width:58px;
+    height:58px;
+    background:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.icon-box i{
+    color:#2f80ff;
+    font-size:18px;
+}
+
+.info-text{
+    color:#555;
+    font-size:14px;
+    line-height:30px;
+    font-weight:400;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    width:100%;
+    background:white;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links{
+    display:flex;
+    gap:42px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    font-size:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a.active{
+    color:#2f80ff;
+}
+
+.nav-links a:hover{
+    color:#2f80ff;
+}
+
+.appointment-btn{
+    text-decoration:none;
+    background:#ff9000;
+    color:white;
+    padding:15px 34px;
+    border-radius:40px;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.appointment-btn:hover{
+    background:#ff7b00;
+}
+
+/* ================= HERO SECTION ================= */
+
+/* ================= HERO SECTION CORRECTED ================= */
+
+.hero{
+    width:100%;
+    height:735px;
+
+    background:
+    linear-gradient(to right,
+    rgba(244,247,250,0.93) 32%,
+    rgba(255,255,255,0.05)),
+    url("bg_2.jpg");
+
+    background-size:cover;
+    background-position:center top;
+
+    display:flex;
+    align-items:center;
+
+    padding-left:10%;
+}
+
+.hero-content{
+    width:600px;
+    margin-top:-10px;
+}
+
+.hero-content h1{
+    font-size:72px;
+    line-height:78px;
+    font-weight:800;
+    letter-spacing:-2px;
+}
+
+.blue-text{
+    color:#2f80ff;
+}
+
+.black-text{
+    color:#000;
+
+}
+
+.hero-content p{
+    margin-top:28px;
+    color:#666;
+    font-size:16px;
+    letter-spacing:1px;
+    font-weight:400;
+    background-image: url(bg_2.jpg);
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:38px;
+
+    text-decoration:none;
+    background:#ff9000;
+    color:white;
+
+    padding:18px 34px;
+    border-radius:40px;
+
+    font-size:18px;
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#ff7b00;
+}
+
+/* ================= NAVBAR CORRECTED ================= */
+
+.navbar{
+    width:100%;
+    height:78px;
+    background:white;
+
+    padding:0 10%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links{
+    display:flex;
+    gap:38px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#111;
+
+    font-size:14px;
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+.nav-links a.active{
+    color:#2f80ff;
+}
+
+.nav-links a:hover{
+    color:#2f80ff;
+}
+
+.appointment-btn{
+    text-decoration:none;
+
+    background:#ff9000;
+    color:white;
+
+    padding:14px 30px;
+    border-radius:40px;
+
+    font-size:16px;
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+.appointment-btn:hover{
+    background:#ff7b00;
+}
+
+/* ================= TOP HEADER CORRECTED ================= */
+
+.top-header{
+    width:100%;
+    background:#f8f8f8;
+
+    padding:24px 10%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo{
+    font-size:22px;
+    font-weight:800;
+}
+
+.logo{
+    color:#000;
+}
+
+.logo span{
+    color:#2f89fc !important;
+}
+
+.top-info{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.icon-box{
+    width:54px;
+    height:54px;
+
+    background:white;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.icon-box i{
+    color:#2f80ff;
+    font-size:16px;
+}
+
+.info-text{
+    color:#666;
+    font-size:14px;
+    line-height:28px;
+    font-weight:400;
+}
+
+/* ================= SERVICES SECTION CORRECTED ================= */
+
+.services{
+    width:80%;
+    margin:auto;
+    margin-top:-80px;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.service-box{
+    text-align:center;
+    padding:50px 28px;
+    color:white;
+}
+
+.service-box:nth-child(1){
+    background:#3f86eb;
+}
+
+.service-box:nth-child(2){
+    background:#1675f0;
+}
+
+.service-box:nth-child(3){
+    background:#3f86eb;
+}
+
+.service-box:nth-child(4){
+    background:#1675f0;
+}
+
+.service-icon{
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+    background:rgba(255,255,255,0.13);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.service-icon i{
+    font-size:38px;
+}
+
+.service-box h3{
+    margin-top:26px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.service-box p{
+    margin-top:18px;
+
+    font-size:15px;
+    line-height:32px;
+
+    color:#edf3ff;
+    font-weight:400;
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section{
+    width:80%;
+    margin:auto;
+    display:flex;
+    gap:60px;
+    background:#f8f8f8;
+}
+
+.about-image{
+    width:47%;
+}
+
+.about-image img{
+    width:100%;
+    height:720px;
+    object-fit:cover;
+    display:block;
+}
+
+.about-content{
+    width:53%;
+    padding-top:55px;
+}
+
+.about-small-title{
+    font-size:14px;
+    letter-spacing:3px;
+    color:#111;
+    font-weight:500;
+}
+
+.about-content h2{
+    margin-top:18px;
+    font-size:34px;
+    line-height:56px;
+    font-weight:800;
+    color:#2d2d2d;
+    max-width:700px;
+}
+
+.about-para{
+    margin-top:42px;
+    font-size:16px;
+    line-height:38px;
+    color:#777;
+    font-weight:400;
+    max-width:720px;
+}
+
+.about-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+.about-box{
+    display:flex;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.about-icon{
+    width:68px;
+    height:68px;
+    border:2px solid #2f80ff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+
+.about-icon i{
+    color:#2f80ff;
+    font-size:24px;
+}
+
+.about-text h3{
+    font-size:18px;
+    font-weight:500;
+    color:#2d2d2d;
+    margin-bottom:12px;
+}
+
+.about-text p{
+    font-size:16px;
+    line-height:34px;
+    color:#777;
+    font-weight:400;
+}
+/* ================= DEPARTMENT SECTION ================= */
+
+.department{
+    width:100%;
+    background:#f8f8f8;
+    padding:110px 0 120px;
+}
+
+/* TOP */
+
+.top{
+    text-align:center;
+    margin-bottom:75px;
+}
+
+.top small{
+    font-size:15px;
+    letter-spacing:4px;
+    color:#111;
+    font-weight:500;
+}
+
+.top h1{
+    font-size:52px;
+    margin-top:20px;
+    color:#2d2d2d;
+    font-weight:800;
+}
+
+.top p{
+    margin-top:35px;
+    font-size:17px;
+    line-height:42px;
+    color:#777;
+    font-weight:400;
+}
+
+/* WRAPPER */
+
+.wrapper{
+    width:80%;
+    margin:auto;
+}
+
+.wrapper input{
+    display:none;
+}
+
+/* TABS */
+
+.tabs{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+}
+
+.tabs label{
+    height:120px;
+    background:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:21px;
+    font-weight:600;
+    color:#111;
+
+    cursor:pointer;
+    position:relative;
+
+    transition:.3s;
+}
+
+#tab1:checked ~ .tabs label[for="tab1"],
+#tab2:checked ~ .tabs label[for="tab2"],
+#tab3:checked ~ .tabs label[for="tab3"],
+#tab4:checked ~ .tabs label[for="tab4"],
+#tab5:checked ~ .tabs label[for="tab5"]{
+
+    background:#2f80ff;
+    color:white;
+}
+
+#tab1:checked ~ .tabs label[for="tab1"]::after,
+#tab2:checked ~ .tabs label[for="tab2"]::after,
+#tab3:checked ~ .tabs label[for="tab3"]::after,
+#tab4:checked ~ .tabs label[for="tab4"]::after,
+#tab5:checked ~ .tabs label[for="tab5"]::after{
+
+    content:"";
+
+    position:absolute;
+    bottom:-12px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-left:12px solid transparent;
+    border-right:12px solid transparent;
+    border-top:12px solid #2f80ff;
+}
+
+/* CONTENT */
+
+.content{
+    display:none;
+
+    background:white;
+
+    padding:70px 60px;
+
+    margin-top:20px;
+}
+
+#tab1:checked ~ .content1,
+#tab2:checked ~ .content2,
+#tab3:checked ~ .content3,
+#tab4:checked ~ .content4,
+#tab5:checked ~ .content5{
+    display:block;
+}
+
+/* MAIN */
+
+.main{
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+    align-items:flex-start;
+}
+
+.left{
+    flex:1;
+}
+
+.left h2{
+    font-size:34px;
+    color:#222;
+    margin-bottom:28px;
+    font-weight:700;
+}
+
+.desc{
+    font-size:17px;
+    line-height:44px;
+    color:#666;
+    margin-bottom:55px;
+}
+
+/* FEATURES */
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.box{
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+.icon{
+    min-width:68px;
+    height:68px;
+
+    background:#2f80ff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:26px;
+}
+
+.text h3{
+    font-size:18px;
+    font-weight:500;
+    color:#222;
+    margin-bottom:14px;
+}
+
+.text p{
+    font-size:16px;
+    line-height:40px;
+    color:#666;
+}
+
+/* IMAGE */
+
+.right img{
+    width:380px;
+    height:600px;
+    object-fit:cover;
+    display:block;
+}
+/* ================= DOCTORS SECTION ================= */
+
+.doctors{
+    width:100%;
+    background:#f8f8f8;
+    padding:110px 0 120px;
+}
+
+/* TOP */
+
+.doctors .top{
+    text-align:center;
+}
+
+.doctors .top small{
+    font-size:15px;
+    letter-spacing:4px;
+    color:#111;
+    font-weight:500;
+}
+
+.doctors .top h1{
+    font-size:52px;
+    margin-top:18px;
+    color:#2d2d2d;
+    font-weight:800;
+}
+
+.doctors .top p{
+    margin-top:35px;
+    font-size:17px;
+    line-height:42px;
+    color:#777;
+    margin-bottom:80px;
+}
+
+/* ROW */
+
+.row{
+    width:80%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:35px;
+}
+
+/* CARD */
+
+.card{
+    text-align:center;
+}
+
+/* IMAGE */
+
+.image{
+    position:relative;
+    overflow:hidden;
+}
+
+.image img{
+    width:100%;
+    height:355px;
+    object-fit:cover;
+    display:block;
+}
+
+/* SOCIAL */
+
+.social{
+    position:absolute;
+    bottom:-70px;
+    left:0;
+
+    width:100%;
+    background:white;
+
+    padding:18px 0;
+
+    transition:.4s;
+}
+
+.social i{
+    color:#ff8a00;
+    font-size:18px;
+    margin:0 11px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.social i:hover{
+    color:#2f80ff;
+}
+
+.card:hover .social{
+    bottom:0;
+}
+
+/* CONTENT */
+
+.card h2{
+    margin-top:28px;
+}
+
+.card h2 a{
+    text-decoration:none;
+    color:#222;
+
+    font-size:23px;
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.card h2 a:hover{
+    color:#2f80ff;
+}
+
+.role{
+    margin-top:16px;
+
+    font-size:13px;
+    letter-spacing:3px;
+
+    color:#b4b4b4;
+}
+
+.card p{
+    margin-top:28px;
+
+    font-size:16px;
+    line-height:40px;
+
+    color:#666;
+}
+/* ================= TESTIMONIAL SECTION ================= */
+
+.testimonial{
+    width:100%;
+    background:#f8f8f8;
+    padding:110px 0 120px;
+}
+
+/* TOP */
+
+.testimonial-top{
+    text-align:center;
+}
+
+.testimonial-top small{
+    font-size:15px;
+    letter-spacing:4px;
+    color:#111;
+    font-weight:500;
+}
+
+.testimonial-top h1{
+    font-size:52px;
+    margin-top:18px;
+    color:#2d2d2d;
+    font-weight:800;
+}
+
+.testimonial-top p{
+    margin-top:35px;
+    font-size:17px;
+    line-height:42px;
+    color:#777;
+}
+
+/* CONTENT */
+
+.testimonial-content{
+    width:100%;
+    margin-top:95px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:38px;
+}
+
+/* IMAGE */
+
+.testimonial-image img{
+    width:145px;
+    height:145px;
+    object-fit:cover;
+    border-radius:4px;
+}
+
+/* TEXT */
+
+.testimonial-text{
+    width:760px;
+    text-align:left;
+}
+
+.quote{
+    font-size:95px;
+    color:#2f80ff;
+    line-height:60px;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+.testimonial-desc{
+    font-size:18px;
+    line-height:52px;
+    color:#4d4d4d;
+    margin-bottom:35px;
+}
+
+.patient-name{
+    font-size:36px;
+    color:#222;
+    font-weight:500;
+    margin-bottom:12px;
+}
+
+.patient-job{
+    font-size:17px;
+    color:#2f80ff;
+}
+
+/* DOTS */
+
+.testimonial-dots{
+    margin-top:65px;
+
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.testimonial-dots span{
+    width:12px;
+    height:12px;
+
+    border-radius:50%;
+    background:#d3d3d3;
+}
+
+.testimonial-dots span.active{
+    background:#2f80ff;
+}
+/* ================= CONSULTATION SECTION CORRECTED ================= */
+
+.consultation-section{
+    width:100%;
+    background:#f8f8f8;
+
+    display:flex;
+    align-items:stretch;
+}
+
+/* LEFT */
+
+.consultation-left{
+    width:50%;
+    background:#2f80ff;
+
+    padding:65px 70px 75px;
+}
+
+.consultation-left small{
+    font-size:14px;
+    letter-spacing:4px;
+    color:#c7dcff;
+    font-weight:500;
+}
+
+.consultation-left h1{
+    margin-top:16px;
+
+    font-size:44px;
+    color:white;
+    font-weight:800;
+}
+
+.consultation-left p{
+    margin-top:35px;
+
+    font-size:16px;
+    line-height:42px;
+
+    color:#eef5ff;
+}
+
+/* FORM */
+
+.consultation-form{
+    margin-top:55px;
+}
+
+.form-group{
+    display:flex;
+    gap:30px;
+    margin-bottom:35px;
+}
+
+.consultation-form input,
+.consultation-form select,
+.consultation-form textarea{
+    width:100%;
+
+    background:transparent;
+    border:none;
+    border-bottom:1px solid rgba(255,255,255,0.25);
+
+    padding-bottom:15px;
+
+    color:white;
+    font-size:15px;
+
+    outline:none;
+}
+
+.consultation-form input::placeholder,
+.consultation-form textarea::placeholder{
+    color:white;
+}
+
+.consultation-form select{
+    color:white;
+    appearance:none;
+    cursor:pointer;
+}
+
+.consultation-form option{
+    color:#222;
+}
+
+.select-box{
+    width:100%;
+    position:relative;
+}
+
+.select-box::after{
+    content:"⌄";
+
+    position:absolute;
+    right:5px;
+    top:-5px;
+
+    color:white;
+    font-size:24px;
+}
+
+.input-icon{
+    width:100%;
+    position:relative;
+}
+
+.input-icon i{
+    position:absolute;
+    right:5px;
+    top:0;
+
+    color:white;
+    font-size:14px;
+}
+
+.consultation-form textarea{
+    height:55px;
+    resize:none;
+}
+
+/* BUTTON */
+
+.consultation-form button{
+    width:280px;
+    height:62px;
+
+    border:none;
+    border-radius:40px;
+
+    background:#ff8a00;
+    color:white;
+
+    font-size:17px;
+    cursor:pointer;
+
+    margin-top:-5px;
+    margin-left:20px;
+
+    transition:.3s;
+}
+
+.consultation-form button:hover{
+    background:#ff7700;
+}
+
+/* RIGHT */
+
+.consultation-right{
+    width:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+
+    padding:70px 40px;
+}
+
+/* FACTS GRID */
+
+.facts-grid{
+    display:grid;
+    grid-template-columns:repeat(2,230px);
+    gap:30px;
+}
+
+.fact-box{
+    background:#f3f3f3;
+
+    height:230px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.fact-box h2{
+    font-size:52px;
+    color:#2f80ff;
+    font-weight:800;
+}
+
+.fact-box p{
+    margin-top:18px;
+
+    font-size:15px;
+    line-height:36px;
+
+    color:#222;
+}
+
+/* VERTICAL TEXT */
+
+.vertical-text{
+    writing-mode:vertical-rl;
+    transform:rotate(180deg);
+
+    letter-spacing:5px;
+    font-size:13px;
+    color:#222;
+}
+/* ================= PRICING SECTION ================= */
+
+.pricing{
+    width:100%;
+    background:#f8f8f8;
+
+    padding:90px 0 110px;
+
+    text-align:center;
+}
+
+/* TOP */
+
+.pricing small{
+    font-size:13px;
+    letter-spacing:4px;
+    color:#111;
+    font-weight:500;
+}
+
+.pricing h1{
+    font-size:42px;
+    margin-top:14px;
+    color:#2d2d2d;
+    font-weight:800;
+}
+
+.toppp{
+    margin-top:28px;
+
+    font-size:15px;
+    line-height:36px;
+
+    color:#777;
+
+    margin-bottom:75px;
+}
+
+/* ROW */
+
+.roww{
+    width:80%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+}
+
+/* CARD */
+
+.cardd{
+    background:white;
+
+    border:2px solid #2f80ff;
+
+    padding:38px 22px 65px;
+
+    position:relative;
+
+    transition:.4s;
+}
+
+.cardd:hover{
+    transform:translateY(-5px);
+}
+
+/* TITLE */
+
+.cardd h2{
+    font-size:24px;
+    font-weight:500;
+    color:#2d2d2d;
+
+    margin-bottom:35px;
+}
+
+/* PRICE */
+
+.price{
+    margin-bottom:40px;
+}
+
+.price span{
+    font-size:18px;
+    color:#2f80ff;
+    font-weight:700;
+}
+
+.price b{
+    font-size:38px;
+    color:#2f80ff;
+    font-weight:800;
+}
+
+.price small{
+    font-size:14px;
+    color:#777;
+    letter-spacing:0;
+}
+
+/* TEXT */
+
+.cardd p{
+    font-size:15px;
+    color:#777;
+
+    margin-bottom:26px;
+}
+
+/* BUTTON */
+
+.btnnn{
+    position:absolute;
+
+    left:50%;
+    bottom:-24px;
+
+    transform:translateX(-50%);
+
+    background:#2f80ff;
+    color:white;
+
+    width:145px;
+    height:52px;
+
+    border-radius:35px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    font-size:15px;
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.btnnn:hover{
+    background:#1d6ff0;
+}
+/* ================= BLOG SECTION ================= */
+
+.blog{
+    width:100%;
+    background:#f8f8f8;
+
+    padding:90px 0 110px;
+
+    text-align:center;
+}
+
+/* TOP */
+
+.blog small{
+    font-size:13px;
+    letter-spacing:4px;
+    color:#111;
+    font-weight:500;
+}
+
+.blog h1{
+    font-size:42px;
+    margin-top:15px;
+    color:#2d2d2d;
+    font-weight:800;
+}
+
+.blog .top{
+    margin-top:28px;
+
+    font-size:15px;
+    line-height:36px;
+
+    color:#777;
+
+    margin-bottom:75px;
+}
+
+/* ROW */
+
+.blog .row{
+    width:80%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+}
+
+/* CARD */
+
+.blog .card{
+    background:white;
+    text-align:left;
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* IMAGE */
+
+.blog .card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+
+    transition:.4s;
+}
+
+.blog .card:hover img{
+    transform:scale(1.05);
+}
+
+/* DATE */
+
+.date{
+    position:absolute;
+    top:0;
+    left:0;
+
+    background:#2f80ff;
+    color:white;
+
+    width:78px;
+    padding:14px 10px;
+
+    text-align:center;
+    line-height:24px;
+
+    z-index:10;
+}
+
+.date h2{
+    font-size:22px;
+    font-weight:700;
+}
+
+.date p{
+    font-size:13px;
+}
+
+/* CONTENT */
+
+.contennt{
+    padding:28px 28px 30px;
+}
+
+.contennt h3{
+    font-size:21px;
+    line-height:36px;
+    color:#222;
+    font-weight:500;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+}
+
+.contennt h3:hover{
+    color:#2f80ff;
+}
+
+.textttt{
+    font-size:15px;
+    line-height:34px;
+    color:#777;
+
+    margin-bottom:28px;
+}
+
+/* BOTTOM */
+
+.bottomm{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* BUTTON */
+
+.btn,
+.bttn,
+.btnnnn{
+    background:#2f80ff;
+    color:white;
+
+    padding:12px 22px;
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-size:14px;
+    font-weight:500;
+
+    transition:.3s;
+}
+
+.btn:hover,
+.bttn:hover,
+.btnnnn:hover{
+    background:#1d6ff0;
+}
+
+/* ADMIN */
+
+.adminn{
+    font-size:14px;
+    color:#2f80ff;
+}
+
+.adminn i{
+    color:#999;
+    margin-left:10px;
+}
+/* ================= FOOTER EXACT SIZE ================= */
+
+footer{
+    background:#070707;
+    padding:85px 90px 30px;
+}
+
+/* MAIN */
+
+footer .main{
+    display:grid;
+    grid-template-columns:1.2fr .8fr 1fr .9fr;
+    gap:70px;
+}
+
+/* LOGO */
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:55px;
+}
+
+.logo span:first-child{
+    color:#2f80ff;
+}
+
+.logo span:last-child{
+    color:#ff8a00;
+}
+
+/* TEXT */
+
+footer .text{
+    font-size:16px;
+    line-height:52px;
+    color:#d0d0d0;
+    margin-bottom:65px;
+}
+
+/* HEADING */
+
+footer h3{
+    font-size:24px;
+    color:#fff;
+    margin-bottom:45px;
+    font-weight:700;
+}
+
+/* LINKS */
+
+footer ul{
+    list-style:none;
+}
+
+footer ul li{
+    font-size:17px;
+    color:#d0d0d0;
+    margin-bottom:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+footer ul li:hover{
+    color:#2f80ff;
+}
+
+/* CONTACT */
+
+.contact li{
+    display:flex;
+    gap:22px;
+    line-height:38px;
+    margin-bottom:32px;
+}
+
+.contact i{
+    margin-top:8px;
+    font-size:18px;
+}
+
+/* BLOG */
+
+.blogg{
+    display:flex;
+    gap:18px;
+    margin-bottom:45px;
+}
+
+.blogg img{
+    width:95px;
+    height:95px;
+    object-fit:cover;
+}
+
+.blogg p{
+    font-size:17px;
+    line-height:40px;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.blogg small{
+    font-size:14px;
+    color:#8d8d8d;
+}
+
+/* TIME */
+
+.time{
+    font-size:18px;
+    color:#fff;
+    margin-bottom:75px;
+}
+
+.time i{
+    margin-right:12px;
+}
+
+/* INPUT */
+
+footer{
+    background:#070707;
+    padding:65px 80px 25px;
+}
+
+/* MAIN */
+
+footer .main{
+    display:grid;
+    grid-template-columns:1.1fr .8fr 1fr .9fr;
+    gap:55px;
+}
+
+/* LOGO */
+
+.logo{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.logo span:first-child{
+    color:#2f80ff;
+}
+
+.logo span:last-child{
+    color:#ff8a00;
+}
+
+/* TEXT */
+
+footer .text{
+    font-size:14px;
+    line-height:42px;
+    color:#d0d0d0;
+    margin-bottom:50px;
+}
+
+/* HEADING */
+
+footer h3{
+    font-size:16px;
+    color:#fff;
+    margin-bottom:32px;
+    font-weight:700;
+}
+
+/* LINKS */
+
+footer ul{
+    list-style:none;
+}
+
+footer ul li{
+    font-size:14px;
+    color:#d0d0d0;
+    margin-bottom:16px;
+    cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact li{
+    display:flex;
+    gap:16px;
+    line-height:30px;
+    margin-bottom:24px;
+}
+
+.contact i{
+    margin-top:5px;
+    font-size:14px;
+}
+
+/* BLOG */
+
+.blogg{
+    display:flex;
+    gap:14px;
+    margin-bottom:34px;
+}
+
+.blogg img{
+    width:78px;
+    height:78px;
+    object-fit:cover;
+}
+
+.blogg p{
+    font-size:14px;
+    line-height:30px;
+    color:#fff;
+    margin-bottom:8px;
+}
+
+.blogg small{
+    font-size:12px;
+    color:#8d8d8d;
+}
+
+/* TIME */
+
+.time{
+    font-size:14px;
+    color:#fff;
+    margin-bottom:55px;
+}
+
+.time i{
+    margin-right:10px;
+}
+
+/* INPUT */
+
+footer input{
+    width:100%;
+    height:52px;
+    background:#1f1f1f;
+    border:none;
+    outline:none;
+
+    padding:0 18px;
+
+    color:#fff;
+    font-size:14px;
+
+    margin-bottom:12px;
+}
+
+/* BUTTON */
+
+footer button{
+    width:100%;
+    height:52px;
+
+    background:#2f80ff;
+    border:none;
+
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+}
+
+/* COPYRIGHT */
+
+.copy{
+    text-align:center;
+    margin-top:75px;
+
+    font-size:14px;
+    color:#b0b0b0;
+}
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .roww{
+        width:90%;
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .roww{
+        grid-template-columns:1fr;
+    }
+
+    .pricing h1{
+        font-size:34px;
+    }
+
+    .toppp{
+        font-size:14px;
+        line-height:32px;
+        padding:0 20px;
+    }
+
+}
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .consultation-section{
+        flex-direction:column;
+    }
+
+    .consultation-left,
+    .consultation-right{
+        width:100%;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .facts-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group{
+        flex-direction:column;
+    }
+
+    .consultation-form button{
+        margin-left:0;
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .consultation-left{
+        padding:50px 25px;
+    }
+
+    .consultation-left h1{
+        font-size:34px;
+    }
+
+    .consultation-left p{
+        font-size:15px;
+        line-height:34px;
+    }
+
+}
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .testimonial-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .testimonial-text{
+        width:90%;
+        text-align:center;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .testimonial-top h1{
+        font-size:38px;
+    }
+
+    .testimonial-top p{
+        font-size:15px;
+        line-height:34px;
+        padding:0 20px;
+    }
+
+    .testimonial-desc{
+        font-size:16px;
+        line-height:38px;
+    }
+
+    .patient-name{
+        font-size:28px;
+    }
+
+}
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .row{
+        width:90%;
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .row{
+        grid-template-columns:1fr;
+    }
+
+    .doctors .top h1{
+        font-size:38px;
+    }
+
+    .doctors .top p{
+        font-size:15px;
+        line-height:34px;
+        padding:0 20px;
+    }
+
+}
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .wrapper{
+        width:90%;
+    }
+
+    .main{
+        flex-direction:column;
+    }
+
+    .right img{
+        width:100%;
+        height:auto;
+    }
+
+}
+
+@media(max-width:900px){
+
+    .tabs{
+        grid-template-columns:1fr;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .top h1{
+        font-size:38px;
+    }
+
+    .top p{
+        font-size:15px;
+        line-height:34px;
+        padding:0 20px;
+    }
+
+    .content{
+        padding:40px 25px;
+    }
+
+    .left h2{
+        font-size:28px;
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px){
+
+    .about-section{
+        flex-direction:column;
+        width:90%;
+    }
+
+    .about-image,
+    .about-content{
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .about-content h2{
+        font-size:28px;
+        line-height:42px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-image img{
+        height:auto;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= TOP HEADER ================= -->
+
+<div class="top-header">
+
+    <div class="logo">
+        Dr.<span>care</span>
+    </div>
+
+    <div class="top-info">
+        <div class="icon-box">
+            <i class="fa-solid fa-map"></i>
+        </div>
+
+        <div class="info-text">
+            Address: 198 West 21th Street,<br>
+            Suite 721 New York NY 10016
+        </div>
+    </div>
+
+    <div class="top-info">
+        <div class="icon-box">
+            <i class="fa-solid fa-paper-plane"></i>
+        </div>
+
+        <div class="info-text">
+            Email: youremail@email.com
+        </div>
+    </div>
+
+    <div class="top-info">
+        <div class="icon-box">
+            <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <div class="info-text">
+            Phone: + 1235 2355 98
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="navbar">
+
+    <div class="nav-links">
+        <a href="#home" class="active">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#doctor">DOCTOR</a>
+        <a href="#department">DEPARTMENTS</a>
+        <a href="#pricing">PRICING</a>
+        <a href="#blog">BLOG</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+
+    <a href="#appp" class="appointment-btn">
+        Make An Appointment
+    </a>
+
+</div>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+        
+        <h1>
+            <span class="blue-text">Helping Your</span><br>
+            <span class="black-text">Stay Happy One</span>
+            
+        </h1>
+
+        <p>
+            EVERYDAY WE BRING HOPE AND SMILE TO THE PATIENT WE SERVE
+        </p>
+
+        <a href="#" class="hero-btn">
+            View our works
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+    <div class="service-box">
+
+        <div class="service-icon">
+            <i class="fa-solid fa-user-doctor"></i>
+        </div>
+
+        <h3>Qualified Doctors</h3>
+
+        <p>
+            Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+        </p>
+
+    </div>
+
+    <div class="service-box">
+
+        <div class="service-icon">
+            <i class="fa-solid fa-truck-medical"></i>
+        </div>
+
+        <h3>Emergency Care</h3>
+
+        <p>
+            Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+        </p>
+
+    </div>
+
+    <div class="service-box">
+
+        <div class="service-icon">
+            <i class="fa-solid fa-stethoscope"></i>
+        </div>
+
+        <h3>Outdoor Checkup</h3>
+
+        <p>
+            Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+        </p>
+
+    </div>
+
+    <div class="service-box">
+
+        <div class="service-icon">
+            <i class="fa-regular fa-clock"></i>
+        </div>
+
+        <h3>24 Hours Service</h3>
+
+        <p>
+            Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about">
+<section class="about-section">
+
+    <div class="about-image">      
+<img src="https://preview.colorlib.com/theme/drcare/images/about.jpg" alt="">
+    </div>
+
+    <div class="about-content">
+
+        <span class="about-small-title">
+            ABOUT DR.CARE
+        </span>
+
+        <h2>
+            Medical specialty concerned with the care of acutely ill hospitalized patients
+        </h2>
+
+        <p class="about-para">
+            On her way she met a copy. The copy warned the Little Blind Text,
+            that where it came from it would have been rewritten a thousand
+            times and everything that was left from its origin would be the word.
+        </p>
+
+        <div class="about-grid">
+
+            <!-- ITEM 1 -->
+
+            <div class="about-box">
+
+                <div class="about-icon">
+                    <i class="fa-solid fa-briefcase-medical"></i>
+                </div>
+
+                <div class="about-text">
+                    <h3>PRIMARY CARE</h3>
+
+                    <p>
+                        Far far away, behind the word mountains,
+                        far from the countries Vokalia.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ITEM 2 -->
+
+            <div class="about-box">
+
+                <div class="about-icon">
+                    <i class="fa-solid fa-syringe"></i>
+                </div>
+
+                <div class="about-text">
+                    <h3>LAB TEST</h3>
+
+                    <p>
+                        Far far away, behind the word mountains,
+                        far from the countries Vokalia.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ITEM 3 -->
+
+            <div class="about-box">
+
+                <div class="about-icon">
+                    <i class="fa-solid fa-notes-medical"></i>
+                </div>
+
+                <div class="about-text">
+                    <h3>SYMPTOM CHECK</h3>
+
+                    <p>
+                        Far far away, behind the word mountains,
+                        far from the countries Vokalia.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ITEM 4 -->
+
+            <div class="about-box">
+
+                <div class="about-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div class="about-text">
+                    <h3>HEART RATE</h3>
+
+                    <p>
+                        Far far away, behind the word mountains,
+                        far from the countries Vokalia.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</section>
+<!-- ================= DEPARTMENT SECTION ================= -->
+<section id="department">
+<section class="department">
+
+<!-- TOP -->
+
+<div class="top" data-aos="fade-up">
+
+<small>DEPARTMENTS</small>
+
+<h1>Clinic Departments</h1>
+
+<p>
+Separated they live in. A small river named Duden flows by their place and supplies it with the<br>
+necessary regelialia. It is a paradisematic country
+</p>
+
+</div>
+
+<!-- WRAPPER -->
+
+<div class="wrapper">
+
+<input type="radio" name="tab" id="tab1" checked>
+<input type="radio" name="tab" id="tab2">
+<input type="radio" name="tab" id="tab3">
+<input type="radio" name="tab" id="tab4">
+<input type="radio" name="tab" id="tab5">
+
+<!-- TABS -->
+
+<div class="tabs" data-aos="fade-up">
+
+<label for="tab1">Neurology</label>
+<label for="tab2">Surgical</label>
+<label for="tab3">Dental</label>
+<label for="tab4">Ophthalmology</label>
+<label for="tab5">Cardiology</label>
+
+</div>
+
+<!-- ================= CONTENT 1 ================= -->
+
+<div class="content content1">
+
+<div class="main">
+
+<div class="left">
+
+<h2>Neurological Departments</h2>
+
+<p class="desc">
+On her way she met a copy. The copy warned the Little Blind Text,
+that where it came from it would have been rewritten a thousand
+times and everything that was left from its origin would be the word.
+</p>
+
+<div class="features">
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+
+<div class="text">
+<h3>PRIMARY CARE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-syringe"></i></div>
+
+<div class="text">
+<h3>LAB TEST</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+
+<div class="text">
+<h3>SYMPTOM CHECK</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+
+<div class="text">
+<h3>HEART RATE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+<img src="dept-1.jpg">
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= CONTENT 2 ================= -->
+
+<div class="content content2">
+
+<div class="main">
+
+<div class="left">
+
+<h2>Surgical Departments</h2>
+
+<p class="desc">
+On her way she met a copy. The copy warned the Little Blind Text,
+that where it came from it would have been rewritten a thousand
+times and everything that was left from its origin would be the word.
+</p>
+
+<div class="features">
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+
+<div class="text">
+<h3>PRIMARY CARE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-syringe"></i></div>
+
+<div class="text">
+<h3>LAB TEST</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+
+<div class="text">
+<h3>SYMPTOM CHECK</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+
+<div class="text">
+<h3>HEART RATE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+<img src="dept-2.jpg">
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= CONTENT 3 ================= -->
+
+<div class="content content3">
+
+<div class="main">
+
+<div class="left">
+
+<h2>Dental Departments</h2>
+
+<p class="desc">
+On her way she met a copy. The copy warned the Little Blind Text,
+that where it came from it would have been rewritten a thousand
+times and everything that was left from its origin would be the word.
+</p>
+
+<div class="features">
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+
+<div class="text">
+<h3>PRIMARY CARE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-syringe"></i></div>
+
+<div class="text">
+<h3>LAB TEST</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+
+<div class="text">
+<h3>SYMPTOM CHECK</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+
+<div class="text">
+<h3>HEART RATE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+<img src="dept-3.jpg">
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= CONTENT 4 ================= -->
+
+<div class="content content4">
+
+<div class="main">
+
+<div class="left">
+
+<h2>Ophthalmology Departments</h2>
+
+<p class="desc">
+On her way she met a copy. The copy warned the Little Blind Text,
+that where it came from it would have been rewritten a thousand
+times and everything that was left from its origin would be the word.
+</p>
+
+<div class="features">
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+
+<div class="text">
+<h3>PRIMARY CARE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-syringe"></i></div>
+
+<div class="text">
+<h3>LAB TEST</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+
+<div class="text">
+<h3>SYMPTOM CHECK</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+
+<div class="text">
+<h3>HEART RATE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+<img src="dept-4.jpg">
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= CONTENT 5 ================= -->
+
+<div class="content content5">
+
+<div class="main">
+
+<div class="left">
+
+<h2>Cardiology Departments</h2>
+
+<p class="desc">
+On her way she met a copy. The copy warned the Little Blind Text,
+that where it came from it would have been rewritten a thousand
+times and everything that was left from its origin would be the word.
+</p>
+
+<div class="features">
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+
+<div class="text">
+<h3>PRIMARY CARE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-syringe"></i></div>
+
+<div class="text">
+<h3>LAB TEST</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+
+<div class="text">
+<h3>SYMPTOM CHECK</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+<div class="box">
+<div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+
+<div class="text">
+<h3>HEART RATE</h3>
+<p>
+Far far away, behind the word mountains,
+far from the countries Vokalia.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+<img src="dept-5.jpg">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= DOCTORS SECTION ================= -->
+<section id="doctor">
+<section class="doctors">
+
+<div class="top" data-aos="fade-up">
+
+<small>DOCTORS</small>
+
+<h1>Our Qualified Doctors</h1>
+
+<p>
+Separated they live in. A small river named Duden flows by their place and supplies it with the<br>
+necessary regelialia. It is a paradisematic country
+</p>
+
+</div>
+
+<div class="row">
+
+<!-- CARD 1 -->
+
+<div class="card" data-aos="fade-up">
+
+<div class="image">
+
+<img src="doc-1.jpg">
+
+<div class="social">
+
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-google-plus-g"></i>
+<i class="fa-brands fa-instagram"></i>
+
+</div>
+
+</div>
+
+<h2><a href="#">Dr. Lloyd Wilson</a></h2>
+
+<div class="role">NEUROLOGIST</div>
+
+<p>
+I am an ambitious workaholic, but apart from that,
+pretty simple person.
+</p>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card" data-aos="fade-up" data-aos-delay="200">
+
+<div class="image">
+
+<img src="doc-2.png">
+
+<div class="social">
+
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-google-plus-g"></i>
+<i class="fa-brands fa-instagram"></i>
+
+</div>
+
+</div>
+
+<h2><a href="#">Dr. Rachel Parker</a></h2>
+
+<div class="role">OPHTHALMOLOGIST</div>
+
+<p>
+I am an ambitious workaholic, but apart from that,
+pretty simple person.
+</p>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="card" data-aos="fade-up" data-aos-delay="400">
+
+<div class="image">
+
+<img src="doc-3.jpg">
+
+<div class="social">
+
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-google-plus-g"></i>
+<i class="fa-brands fa-instagram"></i>
+
+</div>
+
+</div>
+
+<h2><a href="#">Dr. Ian Smith</a></h2>
+
+<div class="role">DENTIST</div>
+
+<p>
+I am an ambitious workaholic, but apart from that,
+pretty simple person.
+</p>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="card" data-aos="fade-up" data-aos-delay="600">
+
+<div class="image">
+
+<img src="doc-4.jpg">
+
+<div class="social">
+
+<i class="fa-brands fa-twitter"></i>
+<i class="fa-brands fa-facebook-f"></i>
+<i class="fa-brands fa-google-plus-g"></i>
+<i class="fa-brands fa-instagram"></i>
+
+</div>
+
+</div>
+
+<h2><a href="#">Dr. Alicia Henderson</a></h2>
+
+<div class="role">PEDIATRICIAN</div>
+
+<p>
+I am an ambitious workaholic, but apart from that,
+pretty simple person.
+</p>
+
+</div>
+
+</div>
+
+</section>
+</section>
+<!-- ================= TESTIMONIAL SECTION ================= -->
+
+<section class="testimonial">
+
+<!-- TOP -->
+
+<div class="testimonial-top" data-aos="fade-up">
+
+<small>TESTIMONIALS</small>
+
+<h1>Our Patients Says About Us</h1>
+
+<p>
+Separated they live in. A small river named Duden flows by their place and supplies it with the<br>
+necessary regelialia. It is a paradisematic country
+</p>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="testimonial-content" data-aos="fade-up">
+
+<div class="testimonial-image">
+
+<img src="person_1.jpg">
+
+</div>
+
+<div class="testimonial-text">
+
+<div class="quote">“</div>
+
+<p class="testimonial-desc">
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<h2 class="patient-name">Racky Henderson</h2>
+
+<p class="patient-job">Farmer</p>
+
+</div>
+
+</div>
+
+<!-- DOTS -->
+
+<div class="testimonial-dots">
+
+<span class="active"></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+</section>
+<!-- ================= CONSULTATION SECTION ================= -->
+<section id="appp">
+<section class="consultation-section">
+
+<!-- LEFT -->
+
+<div class="consultation-left" data-aos="fade-right">
+
+<small>CONSULTATION</small>
+
+<h1>Free Consultation</h1>
+
+<p>
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<!-- FORM -->
+
+<form class="consultation-form">
+
+<div class="form-group">
+<input type="text" placeholder="First Name">
+<input type="text" placeholder="Last Name">
+</div>
+
+<div class="form-group">
+
+<div class="select-box">
+<select>
+<option>Select Your Services</option>
+<option>Neurology</option>
+<option>Dental</option>
+<option>Cardiology</option>
+</select>
+</div>
+
+<input type="text" placeholder="Phone">
+
+</div>
+
+<div class="form-group">
+
+<div class="input-icon">
+<input type="date">
+<i class="fa-regular fa-calendar"></i>
+</div>
+
+<div class="input-icon">
+<input type="time">
+<i class="fa-regular fa-clock"></i>
+</div>
+
+</div>
+
+<div class="form-group">
+
+<textarea placeholder="Message"></textarea>
+
+<button type="submit">
+Appointment
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="consultation-right" data-aos="fade-left">
+
+<div class="facts-grid">
+
+<!-- BOX 1 -->
+
+<div class="fact-box">
+
+<h2>30</h2>
+
+<p>
+Years of<br>
+Experienced
+</p>
+
+</div>
+
+<!-- BOX 2 -->
+
+<div class="fact-box">
+
+<h2>4,500</h2>
+
+<p>
+Happy Patients
+</p>
+
+</div>
+
+<!-- BOX 3 -->
+
+<div class="fact-box">
+
+<h2>84</h2>
+
+<p>
+Number of<br>
+Doctors
+</p>
+
+</div>
+
+<!-- BOX 4 -->
+
+<div class="fact-box">
+
+<h2>300</h2>
+
+<p>
+Number of Staffs
+</p>
+
+</div>
+
+</div>
+
+<div class="vertical-text">
+ABOUT DR.CARE FACTS
+</div>
+
+</div>
+
+</section>
+</section>
+<!-- ================= PRICING SECTION ================= -->
+<section id="pricing">
+<section class="pricing">
+
+<div class="top" data-aos="fade-up">
+
+<small>PRICING</small>
+
+<h1>Our Pricing</h1>
+
+<p class="toppp">
+Separated they live in. A small river named Duden flows by their place and supplies it with the<br>
+necessary regelialia. It is a paradisematic country
+</p>
+
+</div>
+
+<div class="roww">
+
+<!-- CARD 1 -->
+
+<div class="cardd" data-aos="fade-up">
+
+<h2>Basic</h2>
+
+<div class="price">
+<span>$</span>
+<b>24.50</b>
+<small>/ session</small>
+</div>
+
+<p>Diagnostic Services</p>
+<p>Professional Consultation</p>
+<p>Tooth Implants</p>
+<p>Surgical Extractions</p>
+<p>Teeth Whitening</p>
+
+<a href="#" class="btnnn">
+Get Offer
+</a>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="cardd" data-aos="fade-up" data-aos-delay="200">
+
+<h2>Standard</h2>
+
+<div class="price">
+<span>$</span>
+<b>34.50</b>
+<small>/ session</small>
+</div>
+
+<p>Diagnostic Services</p>
+<p>Professional Consultation</p>
+<p>Tooth Implants</p>
+<p>Surgical Extractions</p>
+<p>Teeth Whitening</p>
+
+<a href="#" class="btnnn">
+Get Offer
+</a>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="cardd" data-aos="fade-up" data-aos-delay="400">
+
+<h2>Premium</h2>
+
+<div class="price">
+<span>$</span>
+<b>54.50</b>
+<small>/ session</small>
+</div>
+
+<p>Diagnostic Services</p>
+<p>Professional Consultation</p>
+<p>Tooth Implants</p>
+<p>Surgical Extractions</p>
+<p>Teeth Whitening</p>
+
+<a href="#" class="btnnn">
+Get Offer
+</a>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="cardd" data-aos="fade-up" data-aos-delay="600">
+
+<h2>Platinum</h2>
+
+<div class="price">
+<span>$</span>
+<b>89.50</b>
+<small>/ session</small>
+</div>
+
+<p>Diagnostic Services</p>
+<p>Professional Consultation</p>
+<p>Tooth Implants</p>
+<p>Surgical Extractions</p>
+<p>Teeth Whitening</p>
+
+<a href="#" class="btnnn">
+Get Offer
+</a>
+
+</div>
+
+</div>
+
+</section>
+</section>
+<!-- ================= BLOG SECTION ================= -->
+<section id="blog">
+<section class="blog">
+
+<div class="top" data-aos="fade-up">
+
+<small>BLOG</small>
+
+<h1>Recent Blog</h1>
+
+<p class="top">
+Separated they live in. A small river named Duden flows by their place and supplies it with the<br>
+necessary regelialia. It is a paradisematic country
+</p>
+
+</div>
+
+<div class="row">
+
+<!-- CARD 1 -->
+
+<div class="card" data-aos="fade-up">
+
+<div class="date">
+<h2>23</h2>
+<p>January</p>
+<p>2019</p>
+</div>
+
+<img src="image_1.jpg">
+
+<div class="contennt">
+
+<h3>
+Scary Thing That You Don’t Get Enough Sleep
+</h3>
+
+<p class="textttt">
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<div class="bottomm">
+
+<a href="#" class="btn">
+Read More →
+</a>
+
+<p class="adminn">
+Admin
+<i class="fa-solid fa-message"></i> 3
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="card" data-aos="fade-up" data-aos-delay="200">
+
+<div class="date">
+<h2>23</h2>
+<p>January</p>
+<p>2019</p>
+</div>
+
+<img src="image_2.jpg">
+
+<div class="contennt">
+
+<h3>
+Scary Thing That You Don’t Get Enough Sleep
+</h3>
+
+<p class="textttt">
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<div class="bottomm">
+
+<a href="#" class="bttn">
+Read More →
+</a>
+
+<p class="adminn">
+Admin
+<i class="fa-solid fa-message"></i> 3
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="card" data-aos="fade-up" data-aos-delay="400">
+
+<div class="date">
+<h2>23</h2>
+<p>January</p>
+<p>2019</p>
+</div>
+
+<img src="image_3.jpg">
+
+<div class="contennt">
+
+<h3>
+Scary Thing That You Don’t Get Enough Sleep
+</h3>
+
+<p class="textttt">
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<div class="bottomm">
+
+<a href="#" class="btnnnn">
+Read More →
+</a>
+
+<p class="adminn">
+Admin
+<i class="fa-solid fa-message"></i> 3
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="main">
+
+<!-- COL 1 -->
+
+<div class="col">
+
+<div class="logo">
+<span>Dr.</span><span>care</span>
+</div>
+
+<p class="text">
+Far far away, behind the word mountains, far from the countries
+Vokalia and Consonantia, there live the blind texts.
+</p>
+
+<h3>Have a Questions?</h3>
+
+<ul class="contact">
+
+<li>
+<i class="fa-solid fa-location-dot"></i>
+203 Fake St. Mountain View, San Francisco, California, USA
+</li>
+
+<li>
+<i class="fa-solid fa-phone"></i>
++2 392 3929 210
+</li>
+
+<li>
+<i class="fa-solid fa-envelope"></i>
+info@yourdomain.com
+</li>
+
+</ul>
+
+</div>
+
+<!-- COL 2 -->
+
+<div class="col">
+
+<h3>Links</h3>
+
+<ul>
+
+<li>→ Home</li>
+<li>→ About</li>
+<li>→ Services</li>
+<li>→ Departments</li>
+<li>→ Contact</li>
+
+</ul>
+
+<br><br>
+
+<h3>Services</h3>
+
+<ul>
+
+<li>→ Neurolgy</li>
+<li>→ Dentist</li>
+<li>→ Ophthalmology</li>
+<li>→ Cardiology</li>
+<li>→ Surgery</li>
+
+</ul>
+
+</div>
+
+<!-- COL 3 -->
+
+<div class="col">
+
+<h3>Recent Blog</h3>
+
+<div class="blogg">
+
+<img src="image_1.jpg">
+
+<div>
+
+<p>
+Even the all-powerful
+Pointing has no
+control about
+</p>
+
+<small>
+<i class="fa-regular fa-calendar"></i>
+Dec 25, 2018
+
+&nbsp;
+
+<i class="fa-solid fa-user"></i>
+Admin
+
+&nbsp;
+
+<i class="fa-solid fa-message"></i>
+19
+</small>
+
+</div>
+
+</div>
+
+<div class="blogg">
+
+<img src="image_2.jpg">
+
+<div>
+
+<p>
+Even the all-powerful
+Pointing has no
+control about
+</p>
+
+<small>
+<i class="fa-regular fa-calendar"></i>
+Dec 25, 2018
+
+&nbsp;
+
+<i class="fa-solid fa-user"></i>
+Admin
+
+&nbsp;
+
+<i class="fa-solid fa-message"></i>
+19
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- COL 4 -->
+
+<div class="col">
+
+<h3>Opening Hours</h3>
+
+<p class="time">
+<i class="fa-solid fa-clock"></i>
+We are open 24/7
+</p>
+
+<h3>Subscribe Us!</h3>
+
+<input type="email" placeholder="Enter email address">
+
+<button>
+Subscribe
+</button>
+
+</div>
+
+</div>
+
+<div class="copy">
+Copyright ©2026 All rights reserved | This template is made with 🤍 by Colorlib
+</div>
+
+</footer>
+</body>
+</html>
